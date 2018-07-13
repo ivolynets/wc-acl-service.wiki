@@ -8,9 +8,14 @@ User data structure in JSON format:
     "roles": [String, ...], // user roles
     "permissions": [ // list of permissions
         {
-            "resource": String, // REST resource (optional, if missing then all resources are subject of action)
-            "methods": [String, ...], // HTTP methods (optional, if missing then all methods are subject of action)
-            "action": "allow" | "deny" // action applied to subject
+            "subjects": [ // subjects of action (optional, if missing then all resources and methods are subjects of action)
+                {
+                    "resources": [String, ...], // REST resources (optional, if missing then all resources are subjects of action)
+                    "methods": [String, ...], // HTTP methods (optional, if missing then all methods are subjects of action)
+                },
+                ...
+            ],
+            "action": "allow" | "deny" // action applied to subjects
         },
         ...
     ]
