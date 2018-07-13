@@ -21,3 +21,19 @@ User data structure in JSON format:
     ]
 }
 ```
+JWT token request in JSON format:
+```
+{
+    "claim": {
+        "user": String, // user name
+        "password": String, // user password
+        "subjects": [ // subjects an access is requested to (optional, if missing then access is requested to all subjects)
+            {
+                "resources": [String, ...], // REST resources (optional, if missing then access is requested to all resources)
+                "methods": [String, ...], // HTTP methods (optional, if missing then access is requested to all methods)
+            },
+            ...
+        ]
+    },
+    "signature": String // optional claim signature used in case of authentication with asymmetric keys
+}
