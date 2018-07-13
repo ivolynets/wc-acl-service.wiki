@@ -1,5 +1,5 @@
 User data structure in JSON format:
-
+```json
     {
         "account": Number, // account number a user is associated with
         "name": String, // user name
@@ -15,4 +15,4 @@ User data structure in JSON format:
             ...
         ]
     }
-  
+```
