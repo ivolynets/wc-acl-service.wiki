@@ -10,7 +10,7 @@ User data structure in JSON format:
             {
                 "resource": String, // REST resource (optional, if missing then all resources are subject of action)
                 "methods": [String, ...], // HTTP methods (optional, if missing then all methods are subject of action)
-                "action": "allow" | "deny"
+                "action": "allow" | "deny" // action applied to subject
             },
             ...
         ]
